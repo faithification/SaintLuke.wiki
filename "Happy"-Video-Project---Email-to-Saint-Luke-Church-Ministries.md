@@ -1,0 +1,17 @@
+[You are receiving this email because you are a Point of Contact for a Saint Luke Church Ministry.  I received the list of points of contact from the Parish Office after gaining approval from Fr. Martin for this project.]
+
+In an effort to continue to revitalize the Confirmation experience here at Saint Luke Church, a couple of volunteers and I invite you to actively participate and perform in the recording of a video for the 8th grade students receiving the Sacrament of Confirmation in the spring of 2019. This kind of video project hasn't been done before here at Saint Luke's so I'm asking for your patience and excitement and talent - all at the same time. :-)
+
+The purpose of the video is to surprise the 8th graders and their parents with a Saint Luke Church version of the "Happy" song by Pharrell Williams (video link is below).  "Surprise" might be hard to do since I'm casting a wide net for participants, so no problem if it's not a surprise.  The goal of the video is to have Saint Luke Church ministries perform the "Happy" song (dance and have fun and be creative) and sprinkle in the names of the 8th grade students receiving the Sacrament of Confirmation to let them know that "we are praying for you" or "we love you" or "your are loved by God".  In effect, each ministry lets the students know that each of the Confirmandi (80+ students) is loved - the Confirmandi include the PSR 8th grade students; Saint Luke School 8th grade students; high school students receiving Confirmation; and non-PSR, non-Saint Luke School 8th grade students.  I have informed all 8th grade Catechists about this idea - PSR and Saint Luke School (and have added them to this email).
+
+To track progress on the work to complete the video, please follow our progress and updates here: [https://github.com/faithification/SaintLuke/projects/1?](https://github.com/faithification/SaintLuke/projects/1?) 
+
+This video project brings together the Saint Luke community and will impact the 8th grade students (and their parents!) in a memorable, meaningful, and God-loving way.  In a sense, we are evangelizing to our own. Your participation in the "Happy" video project would crystallize your ministry in a meaningful way because not only do you complete your mission for Saint Luke but you'd be witnessing your mission to 300+ people who will watch the unveiling of the video and countless more who will watch the video once it gets published to the Saint Luke website.
+
+Please contact me if you have questions about this project.  I'll be reaching out to ministries throughout the year.  If you have a special ministry event coming up, let me know.  If you'd like to participate but not sure how, let me know - we will make it work!  If you don't think you have time to participate, let me know - we can be creative and come up with an idea to include your ministry in the video!
+
+Thank you for all you do and please continue to pray for the 80+ students who are going to receive the Sacrament of Confirmation in 2019,
+-Marcel
+8th Grade Catechist, PSR Sun 1030am
+
+"Happy" video link: [https://www.youtube.com/watch?v=ZbZSe6N_BXs](https://www.youtube.com/watch?v=ZbZSe6N_BXs) and also this one too: [https://www.youtube.com/watch?v=ebD_drWYVaI](https://www.youtube.com/watch?v=ebD_drWYVaI)
